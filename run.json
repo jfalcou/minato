@@ -1,6 +1,6 @@
 {
- "at": "2026-11-27T16:52:05+00:00",
- "run": "https://github.com/jfalcou/minato/actions/runs/46036957235",
+ "at": "2026-12-04T15:08:00+00:00",
+ "run": "https://github.com/jfalcou/minato/actions/runs/47360959600",
  "libraries": {
   "copacabana": {
    "current": 25,
@@ -24,13 +24,13 @@
    "fixed": 1
   },
   "kyosu": {
-   "current": 9,
-   "behind": 13,
+   "current": 20,
+   "behind": 2,
    "fixed": 1
   },
   "polyfloat": {
-   "current": 9,
-   "behind": 13,
+   "current": 20,
+   "behind": 2,
    "fixed": 1
   },
   "raberu": {
@@ -44,8 +44,7 @@
    "fixed": 1
   },
   "tts": {
-   "current": 14,
-   "behind": 12,
+   "current": 26,
    "fixed": 1
   }
  }
