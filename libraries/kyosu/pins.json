@@ -1,5 +1,5 @@
 {
- "pull": "https://github.com/jfalcou/kyosu/pull/312",
+ "pull": null,
  "pins": [
   {
    "kind": "matrix",
@@ -38,8 +38,8 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "status": "current"
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "status": "behind"
   },
   {
    "kind": "uses",
@@ -48,8 +48,8 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "status": "current"
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "status": "behind"
   },
   {
    "kind": "uses",
@@ -58,8 +58,8 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "status": "current"
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "status": "behind"
   },
   {
    "kind": "uses",
@@ -68,8 +68,8 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "status": "current"
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "status": "behind"
   },
   {
    "kind": "uses",
@@ -78,8 +78,8 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "status": "current"
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "status": "behind"
   },
   {
    "kind": "uses",
@@ -88,8 +88,8 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "status": "current"
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "status": "behind"
   },
   {
    "kind": "image",
@@ -108,8 +108,8 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "status": "current"
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "status": "behind"
   },
   {
    "kind": "image",
@@ -128,8 +128,8 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "status": "current"
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "status": "behind"
   },
   {
    "kind": "image",
@@ -148,8 +148,8 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "status": "current"
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "status": "behind"
   },
   {
    "kind": "image",
@@ -168,8 +168,8 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "status": "current"
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "status": "behind"
   },
   {
    "kind": "image",
@@ -198,8 +198,8 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "status": "current"
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "status": "behind"
   },
   {
    "kind": "cpm",
@@ -208,7 +208,7 @@
    "source": "jfalcou/tts",
    "form": "sha",
    "current": "5b268b654b0af9aa46406710f23e5297a7658605",
-   "latest": "141b52d85fd7ba4f54f5fdbfc6d998a331a18be7",
+   "latest": "6e264914ca26722c463b76117eb4fce91b9d1925",
    "status": "behind"
   },
   {
@@ -217,9 +217,9 @@
    "line": 56,
    "source": "jfalcou/eve",
    "form": "sha",
-   "current": "09dde6f5c9acab312228c78d7281621a86a87988",
-   "latest": "9de27f2a8702cb3f718dddfee1d15543d32b5788",
-   "status": "behind"
+   "current": "748f7dca94dd22efb083fc5a64449bf4b4c29336",
+   "latest": "748f7dca94dd22efb083fc5a64449bf4b4c29336",
+   "status": "current"
   },
   {
    "kind": "cpm",

@@ -1,5 +1,5 @@
 {
- "pull": "https://github.com/jfalcou/spy/pull/127",
+ "pull": "https://github.com/jfalcou/spy/pull/177",
  "pins": [
   {
    "kind": "matrix",
@@ -107,8 +107,8 @@
    "line": 31,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "a0bec47b2425c7c3ac782793eb87c888b88c66c0",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
    "status": "behind"
   },
   {
@@ -127,8 +127,8 @@
    "line": 60,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "a0bec47b2425c7c3ac782793eb87c888b88c66c0",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
    "status": "behind"
   },
   {
@@ -147,8 +147,8 @@
    "line": 69,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "a0bec47b2425c7c3ac782793eb87c888b88c66c0",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
    "status": "behind"
   },
   {
@@ -167,8 +167,8 @@
    "line": 80,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "a0bec47b2425c7c3ac782793eb87c888b88c66c0",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
    "status": "behind"
   },
   {
@@ -177,8 +177,8 @@
    "line": 87,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "a0bec47b2425c7c3ac782793eb87c888b88c66c0",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
    "status": "behind"
   },
   {
@@ -187,8 +187,8 @@
    "line": 94,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "a0bec47b2425c7c3ac782793eb87c888b88c66c0",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
    "status": "behind"
   },
   {
@@ -197,8 +197,8 @@
    "line": 101,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "a0bec47b2425c7c3ac782793eb87c888b88c66c0",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
    "status": "behind"
   },
   {
@@ -207,8 +207,8 @@
    "line": 27,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "a0bec47b2425c7c3ac782793eb87c888b88c66c0",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
    "status": "behind"
   },
   {
@@ -227,8 +227,8 @@
    "line": 22,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "a0bec47b2425c7c3ac782793eb87c888b88c66c0",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
    "status": "behind"
   },
   {
@@ -247,8 +247,8 @@
    "line": 18,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "a0bec47b2425c7c3ac782793eb87c888b88c66c0",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
    "status": "behind"
   },
   {
@@ -277,8 +277,8 @@
    "line": 18,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "a0bec47b2425c7c3ac782793eb87c888b88c66c0",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
    "status": "behind"
   },
   {
@@ -297,8 +297,8 @@
    "line": 27,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "a0bec47b2425c7c3ac782793eb87c888b88c66c0",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
    "status": "behind"
   },
   {

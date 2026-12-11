@@ -18,7 +18,7 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "95054d7b00a79414ec717fdf0b770f7c9338b789",
-   "latest": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
+   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
    "status": "behind"
   },
   {
@@ -134,7 +134,7 @@
   {
    "kind": "image",
    "file": ".github/workflows/unit-arm.yml",
-   "line": 92,
+   "line": 93,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
    "current": "v10",
@@ -154,17 +154,7 @@
   {
    "kind": "image",
    "file": ".github/workflows/unit-avx512.yml",
-   "line": 76,
-   "source": "ghcr.io/jfalcou/compilers",
-   "form": "tag",
-   "current": "v10",
-   "latest": "v11",
-   "status": "behind"
-  },
-  {
-   "kind": "image",
-   "file": ".github/workflows/unit-avx512.yml",
-   "line": 105,
+   "line": 80,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
    "current": "v10",
