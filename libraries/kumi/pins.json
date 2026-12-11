@@ -1,5 +1,5 @@
 {
- "pull": null,
+ "pull": "https://github.com/jfalcou/kumi/pull/332",
  "pins": [
   {
    "kind": "matrix",
