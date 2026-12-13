@@ -435,6 +435,16 @@ class CMake(Case):
             + ["# Tag: v4.1.0\n" + TTS.format(C)],
         )
 
+    def test_fetchcontent_declare(self):
+        """The GIT_TAG of a FetchContent_Declare call moves with its comment, and a branch stays."""
+        call = "FetchContent_Declare(tts GIT_REPOSITORY https://github.com/jfalcou/tts.git\n  GIT_TAG {}\n)\n"
+        tree = self.tree({"a.cmake": call.format(f"{A} # 3.0"), "b.cmake": call.format("main")})
+        self.assertEqual(
+            [(p.kind, p.source, p.status) for p in tree.measure()],
+            [("fetch", "jfalcou/tts", "behind"), ("fetch", "jfalcou/tts", "fixed")],
+        )
+        self.assertEqual(tree.after("a.cmake"), call.format(f"{C} # v4.1.0"))
+
     def test_other_owners_are_not_pins(self):
         """A repository of another owner is left to Dependabot."""
         tree = self.tree(
@@ -819,6 +829,50 @@ class Images(Case):
             ],
         )
         self.assertEqual(len(tree.measure()), 3)
+
+
+class Markdown(Case):
+    """The YAML blocks of the Markdown pages."""
+
+    USES = "    uses: jfalcou/tts/.github/workflows/x.yml@{}\n"
+
+    def test_uses_in_a_yaml_block(self):
+        """A `uses:` of a YAML block moves with its comment, and the rest of the page stays."""
+        page = "# Workflow\n\nThis job calls it:\n\n```yaml\njobs:\n  x:\n" + self.USES + "```\n\nThe end.\n"
+        tree = self.tree({"doc/index.md": page.format(f"{A} # 3.0")})
+        self.assertEqual([(p.kind, p.line) for p in tree.measure()], [("uses", 8)])
+        self.assertEqual(tree.after("doc/index.md"), page.format(f"{C} # v4.1.0"))
+
+    def test_prose_and_other_blocks_hold_no_pin(self):
+        """A `uses:` in the prose, or in a block of another language, is no pin."""
+        uses = self.USES.format(f"{A} # 3.0")
+        tree = self.tree({"doc/index.md": uses + "\n```\n" + uses + "```\n\n```text\n" + uses + "```\n"})
+        self.assertEqual(tree.measure(), [])
+
+    def test_indented_tilde_and_open_blocks(self):
+        """A block in a list, a block of tildes around backticks, and a block the page leaves open are read."""
+        uses = self.USES.format("4.0")
+        tree = self.tree(
+            {
+                "doc/index.md": f"- item:\n\n  ```yml\n{uses}  ```\n\n"
+                f"~~~yaml\n# ```\n```\n{uses}~~~\n\n{uses}\n"
+                f"```YAML\n{uses}"
+            }
+        )
+        self.assertEqual([p.line for p in tree.measure()], [4, 10, 16])
+
+    def test_each_block_is_read_alone(self):
+        """A block that ends inside a `run: |` hides no pin of the next one."""
+        tree = self.tree(
+            {"doc/index.md": "```yaml\n- run: |\n    echo\n```\n\n```yaml\n" + self.USES.format("4.0") + "```\n"}
+        )
+        self.assertEqual([p.line for p in tree.measure()], [7])
+
+    def test_changelog_stays(self):
+        """The examples of a changelog keep the versions it describes."""
+        page = "```yaml\n" + self.USES.format(f"{A} # 3.0") + "```\n"
+        tree = self.tree({"doc/changelog.md": page, "CHANGELOG.md": page, "doc/log.md": page})
+        self.assertEqual([p.file for p in tree.measure()], ["doc/log.md"])
 
 
 class Files(Case):
