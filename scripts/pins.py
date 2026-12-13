@@ -16,10 +16,14 @@ Usage:
 A pin names a repository of an owner of minato.json, or a tag of one of its images:
     - the GIT_TAG of a CPMAddPackage, CPMDeclarePackage, or CPMFindPackage call, its VERSION, or
       the `gh:owner/name#ref@version` form of the call,
+    - the GIT_TAG of a FetchContent_Declare call,
     - the ref of a `uses:` in a YAML file,
     - a full image reference, such as `ghcr.io/jfalcou/compilers:v11`, in a YAML file or a
       Dockerfile,
     - the `image:` of a matrix file, a tag of the registry minato.json names.
+
+A YAML block of a Markdown page is read as a YAML file. A changelog is skipped, since its examples
+show the versions it describes.
 
 A tag moves to the newest tag of its family, a SHA followed by a tag comment to the commit of the
 newest tag of the comment's family, and a bare SHA to the head of the default branch. A VERSION
@@ -56,7 +60,9 @@ FULL_TAG = re.compile(r"(?:[A-Za-z0-9]+[-_])*v\d+\.\d+\.\d+")
 # A comment word read as a tag the author meant, though the source may not have it: `v5.0.0`.
 TAG_SHAPED = re.compile(r"(?:[A-Za-z0-9]+[-_])*v\d+(?:\.\d+)*")
 
-CPM_CALL = re.compile(r"\b(?:CPMAddPackage|CPMDeclarePackage|CPMFindPackage)\s*\(", re.IGNORECASE)
+FETCH_CALL = re.compile(
+    r"\b(?:CPMAddPackage|CPMDeclarePackage|CPMFindPackage|(?P<content>FetchContent_Declare))\s*\(", re.IGNORECASE
+)
 CPM_GITHUB = re.compile(r"\bGITHUB_REPOSITORY\s+[\"']?(?P<source>[\w.-]+/[\w.-]+?)[\"']?(?=[\s)]|$)")
 CPM_GIT = re.compile(
     r"\bGIT_REPOSITORY\s+[\"']?https://github\.com/(?P<source>[\w.-]+/[\w.-]+?)(?:\.git)?[\"']?(?=[\s)]|$)"
@@ -78,6 +84,11 @@ MATRIX_IMAGE = re.compile(
 )
 BLOCK_SCALAR = re.compile(
     r"""^(?P<lead>\s*(?:-\s+)*)(?:[^\s#'"][^:#]*|"[^"]*"|'[^']*')\s*:\s*[|>](?P<indicator>[0-9+-]*)\s*$"""
+)
+# A fenced YAML block of a Markdown page, which the end of the page closes when no fence does.
+YAML_BLOCK = re.compile(
+    r"^[ \t]*(?P<fence>`{3,}|~{3,})[ \t]*ya?ml\b[^\n]*\n(?P<body>.*?)(?:^[ \t]*(?P=fence)|\Z)",
+    re.IGNORECASE | re.MULTILINE | re.DOTALL,
 )
 BRACKET = re.compile(r"(#?)\[(=*)\[")
 DOCKERFILE = re.compile(
@@ -131,7 +142,7 @@ class Pin:
     """One reference of a library to another library or to an image.
 
     Attributes:
-        kind: Where the reference sits: `cpm`, `uses`, `image`, or `matrix`.
+        kind: Where the reference sits: `cpm`, `fetch`, `uses`, `image`, or `matrix`.
         file: The path of its file in the clone.
         line: Its line in that file, from 1.
         source: The repository, `owner/name`, or the image it names.
@@ -721,14 +732,14 @@ def scan_cmake(path, text, owners):
         owners: The owners whose repositories are pins, in lower case.
 
     Returns:
-        A pin per GIT_TAG or `gh:` reference of a CPM call on a repository of an owner, with its
-        tag comment and its VERSION as labels, commented calls excepted.
+        A pin per GIT_TAG or `gh:` reference of a CPM or FetchContent call on a repository of an
+        owner, with its tag comment and its VERSION as labels, commented calls excepted.
     """
     pins, clean = [], masked(text)
-    for call in CPM_CALL.finditer(clean):
+    for call in FETCH_CALL.finditer(clean):
         base = call.end()
         body = clean[base : call_end(clean, base)]
-        if CPM_CALL.search(body):
+        if FETCH_CALL.search(body):
             continue
         uri = CPM_URI.search(body)
         if uri and not any(uri[g] for g in ("ref", "version", "ref2", "version2")):
@@ -739,6 +750,7 @@ def scan_cmake(path, text, owners):
             continue
         pin = uri_pin(path, text, base, uri, source) if uri else tag_pin(path, text, clean, base, source)
         if pin:
+            pin.kind = "fetch" if call["content"] else "cpm"
             pin.words = pin.words or words_at(text, clean, pin.line, pin.col)
             pins.append(pin)
     return pins
@@ -770,7 +782,7 @@ def uri_pin(path, text, base, uri, source):
 
 
 def tag_pin(path, text, clean, base, source):
-    """Make the pin of the GIT_TAG of a CPM call.
+    """Make the pin of the GIT_TAG of a CPM or FetchContent call.
 
     Args:
         path: The path of the file in the clone.
@@ -897,6 +909,25 @@ def scan_yaml(path, text, owners, images, matrix):
     return pins
 
 
+def scan_markdown(path, text, owners, images):
+    """Find the pins of the YAML blocks of a Markdown page.
+
+    Args:
+        path: The path of the file in the clone.
+        text: Its text.
+        owners: The owners whose repositories are pins, in lower case.
+        images: The images whose tags are pins.
+
+    Returns:
+        The pins scan_yaml() finds in each block, at their lines in the page.
+    """
+    pins = []
+    for block in YAML_BLOCK.finditer(text):
+        above = "\n" * text.count("\n", 0, block.start("body"))
+        pins += scan_yaml(path, above + block["body"], owners, images, None)
+    return pins
+
+
 def image_pins(path, n, code, images):
     """Make a pin per full reference to an image in a line.
 
@@ -1013,8 +1044,9 @@ def scan(root, config):
         config: The content of minato.json.
 
     Returns:
-        The pins of its CMake files, YAML files, matrix files, and Dockerfiles, unresolved. A
-        symbolic link, and a file that resolves outside the clone, are skipped.
+        The pins of its CMake files, YAML files, matrix files, Dockerfiles, and Markdown pages,
+        unresolved. A symbolic link, a file that resolves outside the clone, and a changelog are
+        skipped.
     """
     root = pathlib.Path(root).resolve()
     owners = {o.lower() for o in config["owners"]}
@@ -1029,7 +1061,8 @@ def scan(root, config):
             name.endswith(".json") and matches(path, matrices.get("files", []))
         )
         is_docker = dockerfile(name)
-        if not (is_cmake or is_yaml or is_docker) or full.is_symlink() or not full.is_file():
+        is_markdown = name.endswith(".md") and name.lower() != "changelog.md"
+        if not (is_cmake or is_yaml or is_docker or is_markdown) or full.is_symlink() or not full.is_file():
             continue
         if not full.resolve().is_relative_to(root):
             continue
@@ -1041,6 +1074,8 @@ def scan(root, config):
             pins += scan_cmake(path, text, owners)
         elif is_docker:
             pins += scan_dockerfile(path, text, images)
+        elif is_markdown:
+            pins += scan_markdown(path, text, owners, images)
         else:
             pins += scan_yaml(path, text, owners, images, matrix_image(path, text, matrices))
     return pins
