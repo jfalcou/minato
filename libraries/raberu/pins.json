@@ -1,5 +1,5 @@
 {
- "pull": "https://github.com/jfalcou/raberu/pull/73",
+ "pull": null,
  "pins": [
   {
    "kind": "matrix",
@@ -14,7 +14,7 @@
   {
    "kind": "matrix",
    "file": ".github/matrices/linux.yml",
-   "line": 19,
+   "line": 18,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
    "current": "sycl-v1",
@@ -24,7 +24,7 @@
   {
    "kind": "matrix",
    "file": ".github/matrices/linux.yml",
-   "line": 20,
+   "line": 19,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
    "current": "wasm-v1",
@@ -34,7 +34,7 @@
   {
    "kind": "matrix",
    "file": ".github/matrices/linux.yml",
-   "line": 21,
+   "line": 20,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
    "current": "cross-v1",
@@ -46,10 +46,10 @@
    "file": ".github/workflows/ci.yml",
    "line": 31,
    "source": "jfalcou/copacabana",
-   "form": "sha",
-   "current": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
-   "latest": "39bc073d522268fd195ba150b67787276d3554d2",
-   "status": "behind"
+   "form": "sha-tag",
+   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "latest": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "status": "current"
   },
   {
    "kind": "image",
@@ -66,10 +66,10 @@
    "file": ".github/workflows/ci.yml",
    "line": 60,
    "source": "jfalcou/copacabana",
-   "form": "sha",
-   "current": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
-   "latest": "39bc073d522268fd195ba150b67787276d3554d2",
-   "status": "behind"
+   "form": "sha-tag",
+   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "latest": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "status": "current"
   },
   {
    "kind": "image",
@@ -86,10 +86,10 @@
    "file": ".github/workflows/ci.yml",
    "line": 69,
    "source": "jfalcou/copacabana",
-   "form": "sha",
-   "current": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
-   "latest": "39bc073d522268fd195ba150b67787276d3554d2",
-   "status": "behind"
+   "form": "sha-tag",
+   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "latest": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "status": "current"
   },
   {
    "kind": "image",
@@ -106,40 +106,40 @@
    "file": ".github/workflows/ci.yml",
    "line": 83,
    "source": "jfalcou/copacabana",
-   "form": "sha",
-   "current": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
-   "latest": "39bc073d522268fd195ba150b67787276d3554d2",
-   "status": "behind"
+   "form": "sha-tag",
+   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "latest": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "status": "current"
   },
   {
    "kind": "uses",
    "file": ".github/workflows/ci.yml",
    "line": 91,
    "source": "jfalcou/copacabana",
-   "form": "sha",
-   "current": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
-   "latest": "39bc073d522268fd195ba150b67787276d3554d2",
-   "status": "behind"
+   "form": "sha-tag",
+   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "latest": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "status": "current"
   },
   {
    "kind": "uses",
    "file": ".github/workflows/ci.yml",
    "line": 98,
    "source": "jfalcou/copacabana",
-   "form": "sha",
-   "current": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
-   "latest": "39bc073d522268fd195ba150b67787276d3554d2",
-   "status": "behind"
+   "form": "sha-tag",
+   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "latest": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "status": "current"
   },
   {
    "kind": "uses",
    "file": ".github/workflows/compile-cost.yml",
    "line": 27,
    "source": "jfalcou/copacabana",
-   "form": "sha",
-   "current": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
-   "latest": "39bc073d522268fd195ba150b67787276d3554d2",
-   "status": "behind"
+   "form": "sha-tag",
+   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "latest": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "status": "current"
   },
   {
    "kind": "image",
@@ -156,10 +156,10 @@
    "file": ".github/workflows/documentation.yml",
    "line": 22,
    "source": "jfalcou/copacabana",
-   "form": "sha",
-   "current": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
-   "latest": "39bc073d522268fd195ba150b67787276d3554d2",
-   "status": "behind"
+   "form": "sha-tag",
+   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "latest": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "status": "current"
   },
   {
    "kind": "image",
@@ -176,10 +176,10 @@
    "file": ".github/workflows/integration.yml",
    "line": 18,
    "source": "jfalcou/copacabana",
-   "form": "sha",
-   "current": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
-   "latest": "39bc073d522268fd195ba150b67787276d3554d2",
-   "status": "behind"
+   "form": "sha-tag",
+   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "latest": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "status": "current"
   },
   {
    "kind": "image",
@@ -206,10 +206,10 @@
    "file": ".github/workflows/package-standalone.yml",
    "line": 18,
    "source": "jfalcou/copacabana",
-   "form": "sha",
-   "current": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
-   "latest": "39bc073d522268fd195ba150b67787276d3554d2",
-   "status": "behind"
+   "form": "sha-tag",
+   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "latest": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "status": "current"
   },
   {
    "kind": "image",
@@ -224,22 +224,22 @@
   {
    "kind": "cpm",
    "file": "cmake/dependencies.cmake",
-   "line": 41,
+   "line": 42,
    "source": "jfalcou/copacabana",
-   "form": "sha",
-   "current": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
-   "latest": "39bc073d522268fd195ba150b67787276d3554d2",
-   "status": "behind"
+   "form": "sha-tag",
+   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "latest": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "status": "current"
   },
   {
    "kind": "cpm",
    "file": "cmake/dependencies.cmake",
-   "line": 47,
+   "line": 49,
    "source": "jfalcou/tts",
-   "form": "sha",
-   "current": "6e264914ca26722c463b76117eb4fce91b9d1925",
-   "latest": "0be731c656d56e4c12b3ec7894ebafc9c00e4456",
-   "status": "behind"
+   "form": "sha-tag",
+   "current": "00e1350653aaf18ee1610e58aaadce54a3d5acf0 # v4.1.0",
+   "latest": "00e1350653aaf18ee1610e58aaadce54a3d5acf0 # v4.1.0",
+   "status": "current"
   },
   {
    "kind": "cpm",
