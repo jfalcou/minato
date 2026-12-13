@@ -1,50 +1,20 @@
 {
- "pull": null,
+ "pull": "https://github.com/jfalcou/raberu/pull/73",
  "pins": [
   {
    "kind": "matrix",
    "file": ".github/matrices/linux.yml",
-   "line": 10,
+   "line": 8,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
-   "current": "v11",
-   "latest": "v11",
+   "current": "minimal-v1",
+   "latest": "minimal-v1",
    "status": "current"
   },
   {
    "kind": "matrix",
    "file": ".github/matrices/linux.yml",
-   "line": 11,
-   "source": "ghcr.io/jfalcou/compilers",
-   "form": "tag",
-   "current": "v11",
-   "latest": "v11",
-   "status": "current"
-  },
-  {
-   "kind": "matrix",
-   "file": ".github/matrices/linux.yml",
-   "line": 12,
-   "source": "ghcr.io/jfalcou/compilers",
-   "form": "tag",
-   "current": "v11",
-   "latest": "v11",
-   "status": "current"
-  },
-  {
-   "kind": "matrix",
-   "file": ".github/matrices/linux.yml",
-   "line": 13,
-   "source": "ghcr.io/jfalcou/compilers",
-   "form": "tag",
-   "current": "v11",
-   "latest": "v11",
-   "status": "current"
-  },
-  {
-   "kind": "matrix",
-   "file": ".github/matrices/linux.yml",
-   "line": 14,
+   "line": 19,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
    "current": "sycl-v1",
@@ -54,11 +24,21 @@
   {
    "kind": "matrix",
    "file": ".github/matrices/linux.yml",
-   "line": 15,
+   "line": 20,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
-   "current": "v11",
-   "latest": "v11",
+   "current": "wasm-v1",
+   "latest": "wasm-v1",
+   "status": "current"
+  },
+  {
+   "kind": "matrix",
+   "file": ".github/matrices/linux.yml",
+   "line": 21,
+   "source": "ghcr.io/jfalcou/compilers",
+   "form": "tag",
+   "current": "cross-v1",
+   "latest": "cross-v1",
    "status": "current"
   },
   {
@@ -67,8 +47,8 @@
    "line": 31,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
-   "latest": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
+   "current": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
+   "latest": "39bc073d522268fd195ba150b67787276d3554d2",
    "status": "behind"
   },
   {
@@ -77,8 +57,8 @@
    "line": 40,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
-   "current": "v11",
-   "latest": "v11",
+   "current": "minimal-v1",
+   "latest": "minimal-v1",
    "status": "current"
   },
   {
@@ -87,8 +67,8 @@
    "line": 60,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
-   "latest": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
+   "current": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
+   "latest": "39bc073d522268fd195ba150b67787276d3554d2",
    "status": "behind"
   },
   {
@@ -97,8 +77,8 @@
    "line": 62,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
-   "current": "v11",
-   "latest": "v11",
+   "current": "minimal-v1",
+   "latest": "minimal-v1",
    "status": "current"
   },
   {
@@ -107,8 +87,8 @@
    "line": 69,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
-   "latest": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
+   "current": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
+   "latest": "39bc073d522268fd195ba150b67787276d3554d2",
    "status": "behind"
   },
   {
@@ -117,38 +97,38 @@
    "line": 72,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
-   "current": "v11",
-   "latest": "v11",
+   "current": "doc-v1",
+   "latest": "doc-v1",
    "status": "current"
   },
   {
    "kind": "uses",
    "file": ".github/workflows/ci.yml",
-   "line": 80,
+   "line": 83,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
-   "latest": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
+   "current": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
+   "latest": "39bc073d522268fd195ba150b67787276d3554d2",
    "status": "behind"
   },
   {
    "kind": "uses",
    "file": ".github/workflows/ci.yml",
-   "line": 87,
+   "line": 91,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
-   "latest": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
+   "current": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
+   "latest": "39bc073d522268fd195ba150b67787276d3554d2",
    "status": "behind"
   },
   {
    "kind": "uses",
    "file": ".github/workflows/ci.yml",
-   "line": 94,
+   "line": 98,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
-   "latest": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
+   "current": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
+   "latest": "39bc073d522268fd195ba150b67787276d3554d2",
    "status": "behind"
   },
   {
@@ -157,8 +137,8 @@
    "line": 27,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
-   "latest": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
+   "current": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
+   "latest": "39bc073d522268fd195ba150b67787276d3554d2",
    "status": "behind"
   },
   {
@@ -167,8 +147,8 @@
    "line": 32,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
-   "current": "v11",
-   "latest": "v11",
+   "current": "minimal-v1",
+   "latest": "minimal-v1",
    "status": "current"
   },
   {
@@ -177,8 +157,8 @@
    "line": 22,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
-   "latest": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
+   "current": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
+   "latest": "39bc073d522268fd195ba150b67787276d3554d2",
    "status": "behind"
   },
   {
@@ -187,8 +167,8 @@
    "line": 26,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
-   "current": "v11",
-   "latest": "v11",
+   "current": "doc-v1",
+   "latest": "doc-v1",
    "status": "current"
   },
   {
@@ -197,8 +177,8 @@
    "line": 18,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
-   "latest": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
+   "current": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
+   "latest": "39bc073d522268fd195ba150b67787276d3554d2",
    "status": "behind"
   },
   {
@@ -207,8 +187,8 @@
    "line": 21,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
-   "current": "v11",
-   "latest": "v11",
+   "current": "minimal-v1",
+   "latest": "minimal-v1",
    "status": "current"
   },
   {
@@ -217,8 +197,8 @@
    "line": 29,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
-   "current": "v11",
-   "latest": "v11",
+   "current": "minimal-v1",
+   "latest": "minimal-v1",
    "status": "current"
   },
   {
@@ -227,8 +207,8 @@
    "line": 18,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
-   "latest": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
+   "current": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
+   "latest": "39bc073d522268fd195ba150b67787276d3554d2",
    "status": "behind"
   },
   {
@@ -237,8 +217,8 @@
    "line": 21,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
-   "current": "v11",
-   "latest": "v11",
+   "current": "minimal-v1",
+   "latest": "minimal-v1",
    "status": "current"
   },
   {
@@ -247,8 +227,8 @@
    "line": 41,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
-   "latest": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
+   "current": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
+   "latest": "39bc073d522268fd195ba150b67787276d3554d2",
    "status": "behind"
   },
   {
@@ -258,7 +238,7 @@
    "source": "jfalcou/tts",
    "form": "sha",
    "current": "6e264914ca26722c463b76117eb4fce91b9d1925",
-   "latest": "6e137d271269a1419d3b7074eeb00e1b72a969ed",
+   "latest": "0be731c656d56e4c12b3ec7894ebafc9c00e4456",
    "status": "behind"
   },
   {

@@ -1,5 +1,5 @@
 {
- "pull": null,
+ "pull": "https://github.com/jfalcou/copacabana/pull/194",
  "pins": [
   {
    "kind": "image",
@@ -43,6 +43,16 @@
   },
   {
    "kind": "image",
+   "file": ".github/workflows/site.yml",
+   "line": 30,
+   "source": "ghcr.io/jfalcou/compilers",
+   "form": "tag",
+   "current": "doc-v1",
+   "latest": "doc-v1",
+   "status": "current"
+  },
+  {
+   "kind": "image",
    "file": ".github/workflows/unit.yml",
    "line": 88,
    "source": "ghcr.io/jfalcou/compilers",
@@ -60,6 +70,16 @@
    "current": "minimal-v1",
    "latest": "minimal-v1",
    "status": "current"
+  },
+  {
+   "kind": "cpm",
+   "file": "test/doc/mylib/cmake/dependencies.cmake",
+   "line": 13,
+   "source": "jfalcou/copacabana",
+   "form": "sha-tag",
+   "current": "95054d7b00a79414ec717fdf0b770f7c9338b789 # v9.0.0",
+   "latest": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "status": "behind"
   },
   {
    "kind": "cpm",

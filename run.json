@@ -1,9 +1,10 @@
 {
- "at": "2026-12-13T09:34:11+00:00",
- "run": "https://github.com/jfalcou/minato/actions/runs/49093268948",
+ "at": "2026-12-13T16:41:17+00:00",
+ "run": "https://github.com/jfalcou/minato/actions/runs/49135135737",
  "libraries": {
   "copacabana": {
-   "current": 26,
+   "current": 27,
+   "behind": 1,
    "fixed": 12
   },
   "eve": {
@@ -34,12 +35,12 @@
    "fixed": 1
   },
   "raberu": {
-   "current": 14,
+   "current": 12,
    "behind": 12,
    "fixed": 1
   },
   "spy": {
-   "current": 18,
+   "current": 14,
    "behind": 12,
    "fixed": 1
   },
