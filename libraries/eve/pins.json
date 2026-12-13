@@ -4,7 +4,7 @@
   {
    "kind": "image",
    "file": ".github/workflows/ci-cycle.yml",
-   "line": 75,
+   "line": 76,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
    "current": "v10",
@@ -14,11 +14,11 @@
   {
    "kind": "uses",
    "file": ".github/workflows/ci-cycle.yml",
-   "line": 78,
+   "line": 79,
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "95054d7b00a79414ec717fdf0b770f7c9338b789",
-   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "latest": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
    "status": "behind"
   },
   {
@@ -54,7 +54,7 @@
   {
    "kind": "image",
    "file": ".github/workflows/documentation.yml",
-   "line": 68,
+   "line": 63,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
    "current": "v10",
@@ -64,7 +64,17 @@
   {
    "kind": "image",
    "file": ".github/workflows/documentation.yml",
-   "line": 108,
+   "line": 84,
+   "source": "ghcr.io/jfalcou/compilers",
+   "form": "tag",
+   "current": "v10",
+   "latest": "v11",
+   "status": "behind"
+  },
+  {
+   "kind": "image",
+   "file": ".github/workflows/documentation.yml",
+   "line": 133,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
    "current": "v10",
@@ -134,7 +144,7 @@
   {
    "kind": "image",
    "file": ".github/workflows/unit-arm.yml",
-   "line": 93,
+   "line": 92,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
    "current": "v10",

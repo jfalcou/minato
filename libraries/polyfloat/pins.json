@@ -1,5 +1,5 @@
 {
- "pull": "https://github.com/jfalcou/polyfloat/pull/117",
+ "pull": null,
  "pins": [
   {
    "kind": "matrix",
@@ -37,8 +37,8 @@
    "line": 38,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "latest": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
    "status": "behind"
   },
   {
@@ -47,8 +47,8 @@
    "line": 27,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "latest": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
    "status": "behind"
   },
   {
@@ -57,8 +57,8 @@
    "line": 31,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "latest": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
    "status": "behind"
   },
   {
@@ -77,8 +77,8 @@
    "line": 39,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "latest": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
    "status": "behind"
   },
   {
@@ -97,8 +97,8 @@
    "line": 48,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "latest": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
    "status": "behind"
   },
   {
@@ -107,8 +107,8 @@
    "line": 56,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "latest": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
    "status": "behind"
   },
   {
@@ -117,8 +117,8 @@
    "line": 63,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "latest": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
    "status": "behind"
   },
   {
@@ -127,8 +127,8 @@
    "line": 27,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "latest": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
    "status": "behind"
   },
   {
@@ -147,8 +147,8 @@
    "line": 22,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "latest": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
    "status": "behind"
   },
   {
@@ -167,8 +167,8 @@
    "line": 18,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "latest": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
    "status": "behind"
   },
   {
@@ -197,8 +197,8 @@
    "line": 43,
    "source": "jfalcou/copacabana",
    "form": "sha",
-   "current": "e96014671dfb262482346ddcaa3a1a810b3eebaf",
-   "latest": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
+   "latest": "5749549c866cf86123ce6a395e9674fd0c19d7d8",
    "status": "behind"
   },
   {
@@ -207,8 +207,8 @@
    "line": 49,
    "source": "jfalcou/tts",
    "form": "sha",
-   "current": "141b52d85fd7ba4f54f5fdbfc6d998a331a18be7",
-   "latest": "6e264914ca26722c463b76117eb4fce91b9d1925",
+   "current": "6e264914ca26722c463b76117eb4fce91b9d1925",
+   "latest": "6e137d271269a1419d3b7074eeb00e1b72a969ed",
    "status": "behind"
   },
   {
@@ -217,8 +217,8 @@
    "line": 55,
    "source": "jfalcou/eve",
    "form": "sha",
-   "current": "9de27f2a8702cb3f718dddfee1d15543d32b5788",
-   "latest": "748f7dca94dd22efb083fc5a64449bf4b4c29336",
+   "current": "748f7dca94dd22efb083fc5a64449bf4b4c29336",
+   "latest": "be1e8b693bfc4e4cc5a235060b1f354f771878ca",
    "status": "behind"
   },
   {

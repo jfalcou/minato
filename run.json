@@ -1,13 +1,13 @@
 {
- "at": "2026-12-11T23:48:19+00:00",
- "run": "https://github.com/jfalcou/minato/actions/runs/48900502165",
+ "at": "2026-12-13T09:34:11+00:00",
+ "run": "https://github.com/jfalcou/minato/actions/runs/49093268948",
  "libraries": {
   "copacabana": {
-   "current": 25,
+   "current": 26,
    "fixed": 12
   },
   "eve": {
-   "behind": 28,
+   "behind": 29,
    "fixed": 2
   },
   "fluxion": {
@@ -19,13 +19,13 @@
    "fixed": 6
   },
   "kumi": {
-   "current": 20,
+   "current": 22,
    "behind": 18,
    "fixed": 1
   },
   "kyosu": {
-   "current": 10,
-   "behind": 12,
+   "current": 9,
+   "behind": 13,
    "fixed": 1
   },
   "polyfloat": {
@@ -39,12 +39,13 @@
    "fixed": 1
   },
   "spy": {
-   "current": 30,
+   "current": 18,
+   "behind": 12,
    "fixed": 1
   },
   "tts": {
-   "current": 14,
-   "behind": 12,
+   "current": 15,
+   "behind": 13,
    "fixed": 1
   }
  }
