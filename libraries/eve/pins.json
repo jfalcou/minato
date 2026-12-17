@@ -18,7 +18,7 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "95054d7b00a79414ec717fdf0b770f7c9338b789",
-   "latest": "e31f959a3c84f5c18c47b7dea3a342a60bb4fa9a",
+   "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587",
    "status": "behind"
   },
   {
@@ -304,6 +304,16 @@
   {
    "kind": "cpm",
    "file": "test/integration/cpm-test/CMakeLists.txt",
+   "line": 18,
+   "source": "jfalcou/eve",
+   "form": "variable",
+   "current": "${GIT_BRANCH}",
+   "latest": "${GIT_BRANCH}",
+   "status": "fixed"
+  },
+  {
+   "kind": "fetch",
+   "file": "test/integration/fetch-test/CMakeLists.txt",
    "line": 18,
    "source": "jfalcou/eve",
    "form": "variable",

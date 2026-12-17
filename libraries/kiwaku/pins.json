@@ -120,6 +120,16 @@
    "current": "${GIT_BRANCH}",
    "latest": "${GIT_BRANCH}",
    "status": "fixed"
+  },
+  {
+   "kind": "fetch",
+   "file": "test/integration/fetch-test/CMakeLists.txt",
+   "line": 18,
+   "source": "jfalcou/kiwaku",
+   "form": "variable",
+   "current": "${GIT_BRANCH}",
+   "latest": "${GIT_BRANCH}",
+   "status": "fixed"
   }
  ]
 }

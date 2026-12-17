@@ -38,7 +38,7 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
-   "latest": "e31f959a3c84f5c18c47b7dea3a342a60bb4fa9a",
+   "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587",
    "status": "behind"
   },
   {
@@ -48,7 +48,7 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
-   "latest": "e31f959a3c84f5c18c47b7dea3a342a60bb4fa9a",
+   "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587",
    "status": "behind"
   },
   {
@@ -58,7 +58,7 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
-   "latest": "e31f959a3c84f5c18c47b7dea3a342a60bb4fa9a",
+   "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587",
    "status": "behind"
   },
   {
@@ -78,7 +78,7 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
-   "latest": "e31f959a3c84f5c18c47b7dea3a342a60bb4fa9a",
+   "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587",
    "status": "behind"
   },
   {
@@ -98,7 +98,7 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
-   "latest": "e31f959a3c84f5c18c47b7dea3a342a60bb4fa9a",
+   "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587",
    "status": "behind"
   },
   {
@@ -108,7 +108,7 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
-   "latest": "e31f959a3c84f5c18c47b7dea3a342a60bb4fa9a",
+   "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587",
    "status": "behind"
   },
   {
@@ -118,7 +118,7 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
-   "latest": "e31f959a3c84f5c18c47b7dea3a342a60bb4fa9a",
+   "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587",
    "status": "behind"
   },
   {
@@ -128,7 +128,7 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
-   "latest": "e31f959a3c84f5c18c47b7dea3a342a60bb4fa9a",
+   "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587",
    "status": "behind"
   },
   {
@@ -148,7 +148,7 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
-   "latest": "e31f959a3c84f5c18c47b7dea3a342a60bb4fa9a",
+   "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587",
    "status": "behind"
   },
   {
@@ -168,7 +168,7 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
-   "latest": "e31f959a3c84f5c18c47b7dea3a342a60bb4fa9a",
+   "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587",
    "status": "behind"
   },
   {
@@ -198,7 +198,7 @@
    "source": "jfalcou/copacabana",
    "form": "sha",
    "current": "abd0b36a3c809d11f992a5fa2636d9f77b677a11",
-   "latest": "e31f959a3c84f5c18c47b7dea3a342a60bb4fa9a",
+   "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587",
    "status": "behind"
   },
   {
@@ -208,7 +208,7 @@
    "source": "jfalcou/tts",
    "form": "sha",
    "current": "6e264914ca26722c463b76117eb4fce91b9d1925",
-   "latest": "220f25111b1f9e97884d9a8bf951d9b9e33511c2",
+   "latest": "df5fffa0c7e97eb6bae72ec020f8590495f38dd9",
    "status": "behind"
   },
   {
@@ -218,7 +218,7 @@
    "source": "jfalcou/eve",
    "form": "sha",
    "current": "748f7dca94dd22efb083fc5a64449bf4b4c29336",
-   "latest": "be1e8b693bfc4e4cc5a235060b1f354f771878ca",
+   "latest": "b92d37a752c3358d7671deb00d0309b8d0d82dee",
    "status": "behind"
   },
   {
@@ -229,6 +229,36 @@
    "form": "variable",
    "current": "${GIT_BRANCH}",
    "latest": "${GIT_BRANCH}",
+   "status": "fixed"
+  },
+  {
+   "kind": "fetch",
+   "file": "test/integration/fetch-test/CMakeLists.txt",
+   "line": 15,
+   "source": "jfalcou/polyfloat",
+   "form": "variable",
+   "current": "${GIT_BRANCH}",
+   "latest": "${GIT_BRANCH}",
+   "status": "fixed"
+  },
+  {
+   "kind": "fetch",
+   "file": "test/integration/fetch-test/CMakeLists.txt",
+   "line": 16,
+   "source": "jfalcou/eve",
+   "form": "branch",
+   "current": "main",
+   "latest": "main",
+   "status": "fixed"
+  },
+  {
+   "kind": "fetch",
+   "file": "test/integration/install-test/CMakeLists.txt",
+   "line": 13,
+   "source": "jfalcou/eve",
+   "form": "branch",
+   "current": "main",
+   "latest": "main",
    "status": "fixed"
   }
  ]
