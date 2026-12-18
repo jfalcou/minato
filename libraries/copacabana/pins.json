@@ -1,5 +1,5 @@
 {
- "pull": "https://github.com/jfalcou/copacabana/pull/216",
+ "pull": null,
  "pins": [
   {
    "kind": "image",
@@ -77,9 +77,9 @@
    "line": 169,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "uses",
@@ -87,9 +87,9 @@
    "line": 13,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "uses",
@@ -97,9 +97,9 @@
    "line": 33,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "uses",
@@ -107,9 +107,9 @@
    "line": 17,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "image",
@@ -127,9 +127,9 @@
    "line": 46,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "image",
@@ -147,9 +147,9 @@
    "line": 18,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "uses",
@@ -157,9 +157,9 @@
    "line": 23,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "uses",
@@ -167,9 +167,9 @@
    "line": 70,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "uses",
@@ -177,9 +177,9 @@
    "line": 75,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "uses",
@@ -187,9 +187,9 @@
    "line": 11,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "image",
@@ -207,9 +207,9 @@
    "line": 17,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "image",
@@ -227,9 +227,9 @@
    "line": 26,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "uses",
@@ -237,9 +237,9 @@
    "line": 42,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "image",
@@ -257,9 +257,9 @@
    "line": 11,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "image",
@@ -277,9 +277,9 @@
    "line": 10,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "uses",
@@ -287,9 +287,9 @@
    "line": 10,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "uses",
@@ -297,9 +297,9 @@
    "line": 31,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "uses",
@@ -307,9 +307,9 @@
    "line": 35,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "image",
@@ -327,9 +327,9 @@
    "line": 41,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "image",
@@ -347,9 +347,9 @@
    "line": 105,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "image",
@@ -367,9 +367,9 @@
    "line": 119,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "uses",
@@ -377,9 +377,9 @@
    "line": 10,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "image",
@@ -396,10 +396,10 @@
    "file": "doc/sonar-workflow.md",
    "line": 18,
    "source": "jfalcou/copacabana",
-   "form": "branch",
-   "current": "main",
-   "latest": "main",
-   "status": "fixed"
+   "form": "sha-tag",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
+   "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
+   "status": "current"
   },
   {
    "kind": "uses",
@@ -407,9 +407,9 @@
    "line": 17,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "image",
@@ -427,9 +427,9 @@
    "line": 10,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "cpm",
@@ -437,9 +437,9 @@
    "line": 13,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "39bc073d522268fd195ba150b67787276d3554d2 # v10.0.0",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
    "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "behind"
+   "status": "current"
   },
   {
    "kind": "cpm",

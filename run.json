@@ -1,11 +1,10 @@
 {
- "at": "2026-12-17T09:08:34+00:00",
- "run": "https://github.com/jfalcou/minato/actions/runs/50016244129",
+ "at": "2026-12-18T13:04:53+00:00",
+ "run": "https://github.com/jfalcou/minato/actions/runs/50300871827",
  "libraries": {
   "copacabana": {
-   "current": 38,
-   "behind": 25,
-   "fixed": 14
+   "current": 64,
+   "fixed": 13
   },
   "eve": {
    "behind": 29,
@@ -40,8 +39,7 @@
    "fixed": 2
   },
   "spy": {
-   "current": 14,
-   "behind": 10,
+   "current": 24,
    "fixed": 2
   },
   "tts": {
