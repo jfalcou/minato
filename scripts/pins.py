@@ -26,8 +26,9 @@ A YAML block of a Markdown page is read as a YAML file. A changelog is skipped, 
 show the versions it describes.
 
 A tag moves to the newest tag of its family, a SHA followed by a tag comment to the commit of the
-newest tag of the comment's family, and a bare SHA to the head of the default branch. A VERSION
-follows the tag of its call. A branch, a CMake variable, and a tag outside every family stay. A pin
+newest tag of the comment's family, and a SHA without a tag comment to the head of the default
+branch. A VERSION follows the tag of its call, and beside a SHA without a tag comment, it moves to
+the newest tag of its family. A branch, a CMake variable, and a tag outside every family stay. A pin
 that names a tag the source does not have, or a SHA that is not the commit of its tag, is
 reported unknown and left as it is, so no pin ever moves to an older version.
 """
@@ -1184,16 +1185,17 @@ def resolve_image(pin, remote):
 def resolve_sha(pin, remote):
     """Resolve a pin on a SHA.
 
-    A label that names a tag of the source anchors the SHA to that tag, and the pin moves to the
-    commit of the newest tag of its family. Without label, it moves to the head of the default
-    branch.
+    A tag comment anchors the SHA to its tag, and the pin moves to the commit of the newest tag of
+    its family, with a VERSION that names the same commit. Without a tag comment, the SHA moves to
+    the head of the default branch. A VERSION beside it moves to the newest tag of its family.
 
     Args:
         pin: The pin.
         remote: The source of the tags and heads, a Remote.
 
     Returns:
-        The pin: unknown when a label names no tag, or when the SHA is not the commit of its tag.
+        The pin: unknown when a label names no tag, or when the SHA is not the commit of the tag
+        its comment names.
 
     Raises:
         SourceError: The repository cannot be read.
@@ -1205,15 +1207,18 @@ def resolve_sha(pin, remote):
     anchors = [label_tag(lb, tags) for lb in pin.labels]
     if any(a is None for a in anchors):
         return settle(pin, "sha-tag", "unknown", "a VERSION beside the SHA names no tag of the source")
-    if not anchors:
+    if anchors:
+        tag = anchors[0]
+        name = newest(tags, version(tag)[0], tag) if version(tag) else tag
+    if all(lb.kind == "version" for lb in pin.labels):
         pin.form, pin.new = "sha", remote.head(pin.source)
         if not pin.new:
             return settle(pin, "sha", "unknown", f"{pin.source} has no default branch")
+        if anchors:
+            relabel(pin, name)
         return pin
-    tag = anchors[0]
     if any(tags[a] != tags[tag] for a in anchors) or tags[tag] != pin.ref:
         return settle(pin, "sha-tag", "unknown", f"{pin.ref} is not the commit of {tag}")
-    name = newest(tags, version(tag)[0], tag) if version(tag) else tag
     pin.form, pin.new = "sha-tag", tags[name]
     relabel(pin, name)
     return pin

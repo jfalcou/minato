@@ -253,18 +253,24 @@ class CMake(Case):
             "CPMFindPackage(NAME TTS VERSION 4.1.0\n  GITHUB_REPOSITORY jfalcou/tts GIT_TAG v4.1.0)\n",
         )
 
-    def test_version_anchors_a_sha(self):
-        """A VERSION beside a SHA names its tag: the SHA and the VERSION move together, or the pin is unknown."""
+    def test_version_follows_a_sha(self):
+        """A SHA with a VERSION moves to the head, and its VERSION to the newest tag, or the pin is unknown."""
         tree = self.tree(
             {
                 "a.cmake": f"CPMAddPackage(NAME TTS VERSION 3.0 GITHUB_REPOSITORY jfalcou/tts GIT_TAG {A})\n",
-                "b.cmake": f"CPMAddPackage(NAME TTS VERSION 9.9 GITHUB_REPOSITORY jfalcou/tts GIT_TAG {A})\n",
+                "b.cmake": f"CPMAddPackage(NAME TTS VERSION 4.1.0 GITHUB_REPOSITORY jfalcou/tts GIT_TAG {E})\n",
+                "c.cmake": f"CPMAddPackage(NAME TTS VERSION 9.9 GITHUB_REPOSITORY jfalcou/tts GIT_TAG {A})\n",
             }
         )
+        remote = Remote(head=E)
         self.assertEqual(
-            tree.after("a.cmake"), f"CPMAddPackage(NAME TTS VERSION 4.1.0 GITHUB_REPOSITORY jfalcou/tts GIT_TAG {C})\n"
+            tree.after("a.cmake", remote),
+            f"CPMAddPackage(NAME TTS VERSION 4.1.0 GITHUB_REPOSITORY jfalcou/tts GIT_TAG {E})\n",
         )
-        self.assertEqual([p.status for p in tree.measure() if p.file == "b.cmake"], ["unknown"])
+        self.assertEqual(
+            {p.file: p.status for p in tree.measure(remote)},
+            {"a.cmake": "behind", "b.cmake": "current", "c.cmake": "unknown"},
+        )
 
     def test_comments_branches_and_variables_stay(self):
         """A commented call is no pin, and a branch or a variable stays."""
