@@ -93,6 +93,16 @@
   },
   {
    "kind": "uses",
+   "file": "doc/architectures-workflow.md",
+   "line": 144,
+   "source": "jfalcou/copacabana",
+   "form": "sha-tag",
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
+   "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
+   "status": "current"
+  },
+  {
+   "kind": "uses",
    "file": "doc/ci-cycle-action.md",
    "line": 33,
    "source": "jfalcou/copacabana",
@@ -294,7 +304,7 @@
   {
    "kind": "uses",
    "file": "doc/reusable-workflows.md",
-   "line": 31,
+   "line": 32,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
    "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
@@ -304,7 +314,7 @@
   {
    "kind": "uses",
    "file": "doc/reusable-workflows.md",
-   "line": 35,
+   "line": 36,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
    "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
@@ -314,7 +324,7 @@
   {
    "kind": "image",
    "file": "doc/reusable-workflows.md",
-   "line": 37,
+   "line": 38,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
    "current": "minimal-v1",
@@ -324,7 +334,7 @@
   {
    "kind": "uses",
    "file": "doc/reusable-workflows.md",
-   "line": 41,
+   "line": 42,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
    "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
@@ -334,7 +344,7 @@
   {
    "kind": "image",
    "file": "doc/reusable-workflows.md",
-   "line": 44,
+   "line": 45,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
    "current": "doc-v1",
@@ -344,7 +354,7 @@
   {
    "kind": "uses",
    "file": "doc/reusable-workflows.md",
-   "line": 105,
+   "line": 106,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
    "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
@@ -354,7 +364,7 @@
   {
    "kind": "image",
    "file": "doc/reusable-workflows.md",
-   "line": 108,
+   "line": 109,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
    "current": "minimal-v1",
@@ -364,7 +374,7 @@
   {
    "kind": "uses",
    "file": "doc/reusable-workflows.md",
-   "line": 119,
+   "line": 120,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
    "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
@@ -434,12 +444,13 @@
   {
    "kind": "cpm",
    "file": "test/doc/mylib/cmake/dependencies.cmake",
-   "line": 13,
+   "line": 14,
    "source": "jfalcou/copacabana",
    "form": "sha-tag",
-   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0",
-   "status": "current"
+   "current": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0 VERSION 10.0.0",
+   "latest": "b008ece7487f0fad697b08ed5d586df9cc22b587 # v10.1.0 VERSION 10.0.0",
+   "status": "unknown",
+   "error": "b008ece7487f0fad697b08ed5d586df9cc22b587 is not the commit of v10.1.0"
   },
   {
    "kind": "cpm",
@@ -564,7 +575,7 @@
   {
    "kind": "uses",
    "file": "tools/template/.github/workflows/ci.yml",
-   "line": 31,
+   "line": 26,
    "source": "jfalcou/copacabana",
    "form": "branch",
    "current": "main",
@@ -574,7 +585,7 @@
   {
    "kind": "image",
    "file": "tools/template/.github/workflows/ci.yml",
-   "line": 41,
+   "line": 36,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
    "current": "minimal-v1",
@@ -584,7 +595,7 @@
   {
    "kind": "uses",
    "file": "tools/template/.github/workflows/ci.yml",
-   "line": 62,
+   "line": 57,
    "source": "jfalcou/copacabana",
    "form": "branch",
    "current": "main",
@@ -594,7 +605,7 @@
   {
    "kind": "image",
    "file": "tools/template/.github/workflows/ci.yml",
-   "line": 64,
+   "line": 59,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
    "current": "minimal-v1",
@@ -604,7 +615,7 @@
   {
    "kind": "uses",
    "file": "tools/template/.github/workflows/ci.yml",
-   "line": 71,
+   "line": 66,
    "source": "jfalcou/copacabana",
    "form": "branch",
    "current": "main",
@@ -614,7 +625,7 @@
   {
    "kind": "image",
    "file": "tools/template/.github/workflows/ci.yml",
-   "line": 74,
+   "line": 69,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
    "current": "doc-v1",
@@ -624,7 +635,7 @@
   {
    "kind": "uses",
    "file": "tools/template/.github/workflows/ci.yml",
-   "line": 82,
+   "line": 77,
    "source": "jfalcou/copacabana",
    "form": "branch",
    "current": "main",
@@ -634,7 +645,7 @@
   {
    "kind": "uses",
    "file": "tools/template/.github/workflows/ci.yml",
-   "line": 89,
+   "line": 84,
    "source": "jfalcou/copacabana",
    "form": "branch",
    "current": "main",
@@ -644,7 +655,7 @@
   {
    "kind": "uses",
    "file": "tools/template/.github/workflows/ci.yml",
-   "line": 96,
+   "line": 91,
    "source": "jfalcou/copacabana",
    "form": "branch",
    "current": "main",
@@ -654,7 +665,7 @@
   {
    "kind": "uses",
    "file": "tools/template/.github/workflows/compile-cost.yml",
-   "line": 27,
+   "line": 25,
    "source": "jfalcou/copacabana",
    "form": "branch",
    "current": "main",
@@ -664,7 +675,7 @@
   {
    "kind": "image",
    "file": "tools/template/.github/workflows/compile-cost.yml",
-   "line": 31,
+   "line": 29,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
    "current": "minimal-v1",
@@ -674,7 +685,7 @@
   {
    "kind": "uses",
    "file": "tools/template/.github/workflows/documentation.yml",
-   "line": 22,
+   "line": 20,
    "source": "jfalcou/copacabana",
    "form": "branch",
    "current": "main",
@@ -684,7 +695,7 @@
   {
    "kind": "image",
    "file": "tools/template/.github/workflows/documentation.yml",
-   "line": 26,
+   "line": 25,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
    "current": "doc-v1",
@@ -754,7 +765,7 @@
   {
    "kind": "image",
    "file": "tools/template/.gitlab-ci.yml",
-   "line": 11,
+   "line": 9,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
    "current": "minimal-v1",
@@ -764,7 +775,7 @@
   {
    "kind": "cpm",
    "file": "tools/template/cmake/dependencies.cmake",
-   "line": 41,
+   "line": 39,
    "source": "jfalcou/copacabana",
    "form": "branch",
    "current": "main",
