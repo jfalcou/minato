@@ -104,7 +104,7 @@
   {
    "kind": "uses",
    "file": ".github/workflows/documentation.yml",
-   "line": 22,
+   "line": 26,
    "source": "jfalcou/copacabana",
    "form": "branch",
    "current": "main",
@@ -114,7 +114,7 @@
   {
    "kind": "image",
    "file": ".github/workflows/documentation.yml",
-   "line": 26,
+   "line": 30,
    "source": "ghcr.io/jfalcou/compilers",
    "form": "tag",
    "current": "v11",

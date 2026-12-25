@@ -1,0 +1,255 @@
+{
+ "pull": null,
+ "pins": [
+  {
+   "kind": "matrix",
+   "file": ".github/matrices/linux.yml",
+   "line": 7,
+   "source": "ghcr.io/jfalcou/compilers",
+   "form": "tag",
+   "current": "minimal-v1",
+   "latest": "minimal-v1",
+   "status": "current"
+  },
+  {
+   "kind": "matrix",
+   "file": ".github/matrices/linux.yml",
+   "line": 8,
+   "source": "ghcr.io/jfalcou/compilers",
+   "form": "tag",
+   "current": "minimal-v1",
+   "latest": "minimal-v1",
+   "status": "current"
+  },
+  {
+   "kind": "matrix",
+   "file": ".github/matrices/linux.yml",
+   "line": 9,
+   "source": "ghcr.io/jfalcou/compilers",
+   "form": "tag",
+   "current": "minimal-v1",
+   "latest": "minimal-v1",
+   "status": "current"
+  },
+  {
+   "kind": "image",
+   "file": ".github/workflows/benchmarks.yml",
+   "line": 20,
+   "source": "ghcr.io/jfalcou/compilers",
+   "form": "tag",
+   "current": "minimal-v1",
+   "latest": "minimal-v1",
+   "status": "current"
+  },
+  {
+   "kind": "uses",
+   "file": ".github/workflows/benchmarks.yml",
+   "line": 34,
+   "source": "jfalcou/copacabana",
+   "form": "sha",
+   "current": "9acb05ea633c36b39b88de72060347bbd5126dbc",
+   "latest": "75dcc3689fa103359d9df13b024ca84d3b3b0b4d",
+   "status": "behind"
+  },
+  {
+   "kind": "uses",
+   "file": ".github/workflows/benchmarks.yml",
+   "line": 65,
+   "source": "jfalcou/copacabana",
+   "form": "sha",
+   "current": "9acb05ea633c36b39b88de72060347bbd5126dbc",
+   "latest": "75dcc3689fa103359d9df13b024ca84d3b3b0b4d",
+   "status": "behind"
+  },
+  {
+   "kind": "uses",
+   "file": ".github/workflows/ci.yml",
+   "line": 25,
+   "source": "jfalcou/copacabana",
+   "form": "sha",
+   "current": "9acb05ea633c36b39b88de72060347bbd5126dbc",
+   "latest": "75dcc3689fa103359d9df13b024ca84d3b3b0b4d",
+   "status": "behind"
+  },
+  {
+   "kind": "uses",
+   "file": ".github/workflows/ci.yml",
+   "line": 32,
+   "source": "jfalcou/copacabana",
+   "form": "sha",
+   "current": "9acb05ea633c36b39b88de72060347bbd5126dbc",
+   "latest": "75dcc3689fa103359d9df13b024ca84d3b3b0b4d",
+   "status": "behind"
+  },
+  {
+   "kind": "image",
+   "file": ".github/workflows/ci.yml",
+   "line": 34,
+   "source": "ghcr.io/jfalcou/compilers",
+   "form": "tag",
+   "current": "minimal-v1",
+   "latest": "minimal-v1",
+   "status": "current"
+  },
+  {
+   "kind": "uses",
+   "file": ".github/workflows/ci.yml",
+   "line": 41,
+   "source": "jfalcou/copacabana",
+   "form": "sha",
+   "current": "9acb05ea633c36b39b88de72060347bbd5126dbc",
+   "latest": "75dcc3689fa103359d9df13b024ca84d3b3b0b4d",
+   "status": "behind"
+  },
+  {
+   "kind": "image",
+   "file": ".github/workflows/ci.yml",
+   "line": 44,
+   "source": "ghcr.io/jfalcou/compilers",
+   "form": "tag",
+   "current": "doc-v1",
+   "latest": "doc-v1",
+   "status": "current"
+  },
+  {
+   "kind": "uses",
+   "file": ".github/workflows/ci.yml",
+   "line": 52,
+   "source": "jfalcou/copacabana",
+   "form": "sha",
+   "current": "9acb05ea633c36b39b88de72060347bbd5126dbc",
+   "latest": "75dcc3689fa103359d9df13b024ca84d3b3b0b4d",
+   "status": "behind"
+  },
+  {
+   "kind": "uses",
+   "file": ".github/workflows/compile-cost.yml",
+   "line": 24,
+   "source": "jfalcou/copacabana",
+   "form": "sha",
+   "current": "9acb05ea633c36b39b88de72060347bbd5126dbc",
+   "latest": "75dcc3689fa103359d9df13b024ca84d3b3b0b4d",
+   "status": "behind"
+  },
+  {
+   "kind": "image",
+   "file": ".github/workflows/compile-cost.yml",
+   "line": 28,
+   "source": "ghcr.io/jfalcou/compilers",
+   "form": "tag",
+   "current": "minimal-v1",
+   "latest": "minimal-v1",
+   "status": "current"
+  },
+  {
+   "kind": "uses",
+   "file": ".github/workflows/documentation.yml",
+   "line": 23,
+   "source": "jfalcou/copacabana",
+   "form": "sha",
+   "current": "9acb05ea633c36b39b88de72060347bbd5126dbc",
+   "latest": "75dcc3689fa103359d9df13b024ca84d3b3b0b4d",
+   "status": "behind"
+  },
+  {
+   "kind": "image",
+   "file": ".github/workflows/documentation.yml",
+   "line": 27,
+   "source": "ghcr.io/jfalcou/compilers",
+   "form": "tag",
+   "current": "doc-v1",
+   "latest": "doc-v1",
+   "status": "current"
+  },
+  {
+   "kind": "uses",
+   "file": ".github/workflows/integration.yml",
+   "line": 17,
+   "source": "jfalcou/copacabana",
+   "form": "sha",
+   "current": "9acb05ea633c36b39b88de72060347bbd5126dbc",
+   "latest": "75dcc3689fa103359d9df13b024ca84d3b3b0b4d",
+   "status": "behind"
+  },
+  {
+   "kind": "image",
+   "file": ".github/workflows/integration.yml",
+   "line": 22,
+   "source": "ghcr.io/jfalcou/compilers",
+   "form": "tag",
+   "current": "minimal-v1",
+   "latest": "minimal-v1",
+   "status": "current"
+  },
+  {
+   "kind": "image",
+   "file": ".github/workflows/integration.yml",
+   "line": 30,
+   "source": "ghcr.io/jfalcou/compilers",
+   "form": "tag",
+   "current": "minimal-v1",
+   "latest": "minimal-v1",
+   "status": "current"
+  },
+  {
+   "kind": "uses",
+   "file": ".github/workflows/macos.yml",
+   "line": 20,
+   "source": "jfalcou/copacabana",
+   "form": "sha",
+   "current": "9acb05ea633c36b39b88de72060347bbd5126dbc",
+   "latest": "75dcc3689fa103359d9df13b024ca84d3b3b0b4d",
+   "status": "behind"
+  },
+  {
+   "kind": "cpm",
+   "file": "cmake/dependencies.cmake",
+   "line": 39,
+   "source": "jfalcou/copacabana",
+   "form": "sha",
+   "current": "9acb05ea633c36b39b88de72060347bbd5126dbc VERSION 10.1.0",
+   "latest": "75dcc3689fa103359d9df13b024ca84d3b3b0b4d VERSION 10.1.0",
+   "status": "behind"
+  },
+  {
+   "kind": "cpm",
+   "file": "cmake/dependencies.cmake",
+   "line": 45,
+   "source": "jfalcou/tts",
+   "form": "sha",
+   "current": "540c71f9f013762cf8d85deabc27f441c76db433",
+   "latest": "0481c83615da1895f3d4b8785d34b8ba0cdacc2f",
+   "status": "behind"
+  },
+  {
+   "kind": "cpm",
+   "file": "cmake/dependencies.cmake",
+   "line": 53,
+   "source": "jfalcou/eve",
+   "form": "sha",
+   "current": "b92d37a752c3358d7671deb00d0309b8d0d82dee",
+   "latest": "a2cdd38292a7f6a5f71eb389ec1acc8a8cb09a62",
+   "status": "behind"
+  },
+  {
+   "kind": "cpm",
+   "file": "test/integration/cpm-test/CMakeLists.txt",
+   "line": 18,
+   "source": "jfalcou/meatballs",
+   "form": "variable",
+   "current": "${GIT_BRANCH}",
+   "latest": "${GIT_BRANCH}",
+   "status": "fixed"
+  },
+  {
+   "kind": "fetch",
+   "file": "test/integration/fetch-test/CMakeLists.txt",
+   "line": 15,
+   "source": "jfalcou/meatballs",
+   "form": "variable",
+   "current": "${GIT_BRANCH}",
+   "latest": "${GIT_BRANCH}",
+   "status": "fixed"
+  }
+ ]
+}
